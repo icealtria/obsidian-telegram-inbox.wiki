@@ -7,7 +7,7 @@ Just like the [Messagetemplate](https://github.com/icealtria/obsidian-telegram-i
 - `name`: The name of the sender of the message.
 - `origin_name`: The name associated with the origin of the forwarded message.
 
-### Example
+## Example
 ```
 Telegram-Inbox.md
 ```
