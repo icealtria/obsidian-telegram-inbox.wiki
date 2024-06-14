@@ -1,4 +1,4 @@
-Just like the [Messagetemplate](https://github.com/icealtria/obsidian-telegram-inbox/wiki/Message-template), you can use the template to generate the path.
+Just like the [Message template](https://github.com/icealtria/obsidian-telegram-inbox/wiki/Message-template), you can use the template to generate the path.
 
 ## Available Data
 
