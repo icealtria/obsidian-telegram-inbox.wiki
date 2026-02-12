@@ -3,7 +3,7 @@ Just like the [Message template](https://github.com/icealtria/obsidian-telegram-
 ## Available Data
 
 - `date`: Date when the message was sent (Format: YYYY-MM-DD).
-- `time`: Time when the message was sent (Format: HH-mm, safe for filenames).
+- `time`: Time when the message was sent (Format: HH-mm).
 - `user_id`: Unique identifier of the sender.
 - `name`: Full name of the sender.
 - `first_name`: First name of the sender.
