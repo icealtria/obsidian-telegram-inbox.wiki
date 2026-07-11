@@ -1,6 +1,6 @@
 Message template utilizes the [Mustache](https://mustache.github.io/) syntax for defining templates.
 
-### Available Data
+### Available template variables
 
 The following data fields are available for use in custom message templates. Note that some fields may not exist for all messages:
 
