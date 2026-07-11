@@ -1,6 +1,6 @@
 Just like the [Message template](https://github.com/icealtria/obsidian-telegram-inbox/wiki/Message-template), you can use the template to generate the path.
 
-## Available Data
+## Available template variables
 
 - `message_id`: Unique identifier of the message.
 - `date`: Date when the message was sent (Format: YYYY-MM-DD).
