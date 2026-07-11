@@ -2,6 +2,7 @@ Just like the [Message template](https://github.com/icealtria/obsidian-telegram-
 
 ## Available Data
 
+- `message_id`: Unique identifier of the message.
 - `date`: Date when the message was sent (Format: YYYY-MM-DD).
 - `time`: Time when the message was sent (Format: HH-mm).
 - `user_id`: Unique identifier of the sender.
